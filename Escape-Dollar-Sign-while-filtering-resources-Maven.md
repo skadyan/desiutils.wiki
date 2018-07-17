@@ -1,5 +1,6 @@
+```xml
 <properties>
-	<dolloarSign>\$</dolloarSign>
+	<dollarSign>\$</dollarSign>
 	<maven.resources.escapeString>\</maven.resources.escapeString>
 </properties>
 <build>
@@ -10,10 +11,13 @@
 		</resource>
 	</resources>
 </build>
+```
 
--------
-F.g. You have defined a variable @env.key@ in your resource file,say - applicationContext.xml with defined value '${user.name}' under profile tag in your pom.xml. 
+---
 
+F.g. You have defined a variable `@env.key@` in your resource file, say - `applicationContext.xml` with defined value `'${user.name}'` under profile tag in your `pom.xml`. 
+
+```xml
 <profiles>
 	<profile>
 		<id>test</id>
@@ -25,6 +29,4 @@ F.g. You have defined a variable @env.key@ in your resource file,say - applicati
 		</properties>
 	</profile>
 </profiles>
-
-
-
+```
